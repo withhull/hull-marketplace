@@ -1,0 +1,14 @@
+id: altworthy
+name: Altworthy
+description: "Finds alternatives to Big Tech apps and compares up to four products by owner, price and license, with dated sources. Lookups need no account. Submissions and corrections require OAuth."
+author: Altworthy
+url: https://github.com/robertkeus/altworthy-mcp
+logoUrl: https://altworthy.com/icon-512.png
+category: search
+content:
+  - name: Remote Server
+    content: |
+      {
+        "type": "streamable-http",
+        "url": "https://altworthy.com/mcp"
+      }
